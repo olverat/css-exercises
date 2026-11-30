@@ -1,41 +1,27 @@
 body {
-	background: #eee;
-	font-family: sans-serif;
+  background: #eee;
+  font-family: sans-serif;
 }
 
 .card {
-	width: 725px;
-	background: #fff;
-	margin: 15px auto;
-	padding: 15px;
+  width: 400px;
+  background: #fff;
+  margin: 16px auto;
 }
 
 .title {
-	background: #e3f4ff;
-	padding: 12px;
-	font-size: 28px;
-	margin: 15px 0;
+  background: #e3f4ff;
 }
 
 .content {
-	background: #e3f4ff;
-	padding: 25px 15px;
-	font-size: 28px;
-	margin-bottom: 15px;
+  background: #e3f4ff;
 }
 
 .button-container {
-	background: #e3f4ff;
-	text-align: center;
-	padding: 10px 45px;
-	font-size: 28px;
+  background: #e3f4ff;
 }
 
 button {
-	background: white;
-	border: 1px solid #eee;
-	display: block;
-	margin: 0 auto;
-	padding: 12px 45px;
-	font-size: 28px;
+  background: white;
+  border: 1px solid #eee;
 }
